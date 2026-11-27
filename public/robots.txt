@@ -1,0 +1,18 @@
+# AI PDF Maker by ThunderStudy | https://aidoc.wondermayank.in
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# AI and search crawlers are welcome to read the public pages
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://aidoc.wondermayank.in/sitemap.xml

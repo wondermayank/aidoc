@@ -1,0 +1,23 @@
+# AI Document Maker
+
+> A free web tool by wondermayank (ThunderStudy) that turns plain notes into a beautiful, styled PDF, Word, Slides, Excel or audio file. AI chooses colours and headings only. The user's original text is never changed or removed. The PDF is made inside the user's browser.
+
+Public URL: https://aidoc.wondermayank.in/
+Created by: wondermayank. Design help: Shruti.
+
+## Main pages
+- [AI PDF Maker](https://aidoc.wondermayank.in/): the tool. Paste or upload text, choose a style, download the PDF.
+- [Design guide and rules](https://aidoc.wondermayank.in/design.md): how the interface and documents are designed.
+- [Full details for LLMs](https://aidoc.wondermayank.in/llms-full.txt): complete description, options, limits and FAQ.
+
+## Key facts
+- Free, no sign-up, no account.
+- Input: pasted text, a .txt, .md or .csv file (up to 500 KB, 400 lines), or a topic for the optional "Write with AI" draft.
+- Outputs: PDF, Word (.docx), Slides (.pptx), Excel (.xlsx) and Audio (read aloud). PDF and Word can have an A4 or Letter page with optional title banner, the user's name at the bottom left and page numbers at the bottom right.
+- Maths: $formulas$ render with KaTeX. Tables become Excel sheets. AI providers: Groq, OrcaRouter and OpenRouter with automatic fallback.
+- Extras: quick templates, 7 colours, 3 layouts, 5 fonts (including Hindi + English), a choice of free AI models, and autosave on the user's own device.
+- The AI only returns styling (colours and a role for each line). A built-in check confirms that every word of the text is kept before the download button unlocks.
+
+## Optional
+- [Creator site](https://wondermayank.in): more tools by wondermayank.
+- [Sitemap](https://aidoc.wondermayank.in/sitemap.xml)
