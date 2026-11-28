@@ -1,0 +1,15 @@
+AI Document Maker (aidoc)
+Copyright 2026 Mayank Shrivastava (Wondermayank)
+https://wondermayank.in/
+https://github.com/wondermayank/aidoc
+
+This product includes software developed by Wondermayank
+as part of the ThunderStudy project.
+
+Credits:
+- Design help by Shruti (look, options and PDF style).
+
+Third-party components (each keeps its own license and terms):
+- KaTeX and the browser libraries loaded for Word, Slides and Excel output
+- Google Fonts (Inter, Noto Sans, Noto Serif) - SIL OFL
+- AI services: Groq, OpenRouter and OrcaRouter (their own terms apply)
